@@ -1,8 +1,8 @@
-# Hey there, I'm Giuseppe! 👋
+### Hey there, I'm Giuseppe! 👋
 
 🎓 I'm a student at the **University of Calabria**, currently pursuing a master's degree in **Artificial Intelligence & Data Science**.
 
-💻 My journey started with a technical high school education and continued with a bachelor's degree in Computer Science. Somewhere along the way, I decided that regular bugs weren't enough, so I started exploring AI too. 🤖
+💻 With a background in technical education and a bachelor's in Computer Science, I decided that regular bugs weren't enough, so I started exploring AI too. 🤖
 
 🧠 These days, I'm discovering different AI technologies, experimenting with new ideas, and learning how to turn data, code into something useful.
 
